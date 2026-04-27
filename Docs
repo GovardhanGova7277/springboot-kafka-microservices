@@ -1,0 +1,32 @@
+What is event-driven architecture?
+
+Event-driven architecture (EDA) is a software design pattern in which decoupled applications can asynchronously publish and subscribe to events via an event broker/message broker.
+
+In an Event-Driven Architecture, applications communicate with each other by sending and/or receiving events or messages.
+
+Event-driven architecture is often referred to as "asynchronous" communication.
+
+Event-driven apps can be created in any programming language because event-driven is a programming approach, not a language.
+
+An event-driven architecture is loosely coupled.
+
+
+Lombok will generate:
+
+A constructor with all fields (User(String name, int age))
+
+A default constructor (User())
+
+Getters and setters for name and age
+
+toString(), equals(), and hashCode() methods
+
+So your class is fully usable — with no need to write all that boilerplate code manually.
+
+Important Notes
+
+Lombok works at compile time — it modifies the class when your code is compiled.
+
+You need to have Lombok installed in your IDE and included as a dependency.
+
+The actual code it generates is invisible in the source, but your IDE may show it (depending on settings).
